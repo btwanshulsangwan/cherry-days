@@ -1,0 +1,38 @@
+{
+  "name": "cherry-days-community",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24.14.0 <25"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "check": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "build": "npm run check && npm run notices && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "account": "node server/start.mjs",
+    "notices": "node scripts/notices.mjs",
+    "format": "prettier --write src server tests scripts docs README.md CONTRIBUTING.md index.html tsconfig.json"
+  },
+  "dependencies": {
+    "@fontsource/caveat": "6.0.0",
+    "@fontsource/dm-sans": "6.0.0",
+    "@fontsource/fraunces": "6.0.0",
+    "lucide-react": "1.96.0",
+    "openid-client": "6.9.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "fake-indexeddb": "6.2.9",
+    "jose": "6.3.1",
+    "prettier": "3.10.3",
+    "typescript": "5.9.3",
+    "vite": "8.4.6"
+  }
+}

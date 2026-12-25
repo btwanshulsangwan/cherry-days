@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 104">
+<defs>
+<radialGradient id="c" cx=".38" cy=".28" r=".76"><stop stop-color="#ff99a1"/><stop offset=".29" stop-color="#ed3d54"/><stop offset=".68" stop-color="#aa0928"/><stop offset="1" stop-color="#620625"/></radialGradient>
+<linearGradient id="l" x2=".8" y2="1"><stop stop-color="#acb96e"/><stop offset="1" stop-color="#3c5528"/></linearGradient>
+<linearGradient id="b" x2=".6" y2="1"><stop stop-color="#d04d65"/><stop offset=".42" stop-color="#ffd4d4"/><stop offset=".64" stop-color="#ee8096"/><stop offset="1" stop-color="#9e3041"/></linearGradient>
+<g id="f"><path d="M0 1C-28-11-30 32-7 41C14 53 35 15 18 3Q10-3 0 1" fill="url(#c)"/><path d="M-15 12Q-12 6-7 7" stroke="#fff8ef" fill="none" stroke-width="4" stroke-linecap="round"/><ellipse cx="-15" cy="19" rx="1.6" ry="2.3" fill="#ffe7df"/></g>
+</defs>
+<path d="M51 22Q26-10 6 20Q25 39 51 22M52 21Q73-8 94 14Q74 35 52 21" fill="url(#l)"/>
+<path d="M25 59Q43 39 51 21Q71 34 74 64" fill="none" stroke="#58622a" stroke-width="3"/>
+<use href="#f" transform="translate(27 52) rotate(-11)"/><use href="#f" transform="translate(72 58) rotate(14)"/>
+<path fill="url(#b)" d="M50 26C21 0 13 20 22 34Q31 39 50 26L30 40 40 40 41 50 52 29 67 48 68 39 80 39 54 26C94 44 94 0 61 18L50 26"/><rect fill="url(#b)" x="45" y="19" width="13" height="14" rx="5"/>
+</svg>
